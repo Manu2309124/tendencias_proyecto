@@ -1,8 +1,8 @@
 # app/services/pedido_service.py
 
 from app.extensions import db
-from app.domain.models.Pedido import Pedido
-from app.domain.models.ItemPedido import ItemPedido
+from app.modelo.domain.models.Pedido import Pedido
+from app.modelo.domain.models.ItemPedido import ItemPedido
 
 def crear_pedido(data):
     pedido = Pedido(cliente_nombre=data["cliente"])

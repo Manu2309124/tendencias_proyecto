@@ -1,0 +1,3 @@
+crear rama
+planing
+plnea poner esta aplicacion en arquitectura mvc debe correr
