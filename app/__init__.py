@@ -2,6 +2,7 @@
 
 from flask import Flask
 from app.extensions import db, migrate
+from app.controllers.PedidoController import pedido_bp
 
 def create_app():
     app = Flask(__name__)
@@ -11,5 +12,8 @@ def create_app():
 
     db.init_app(app)
     migrate.init_app(app, db)
+
+    # Registrar el Blueprint de pedidos
+    app.register_blueprint(pedido_bp, url_prefix='/api')
 
     return app
